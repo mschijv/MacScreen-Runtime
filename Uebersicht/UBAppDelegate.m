@@ -335,13 +335,6 @@ int const PORT = 41416;
     [[NSWorkspace sharedWorkspace]openURL:preferences.widgetDir];
 }
 
-- (IBAction)visitWidgetGallery:(id)sender
-{
-    [[NSWorkspace sharedWorkspace]
-        openURL:[NSURL URLWithString:@"http://tracesof.net/uebersicht-widgets/"]
-    ];
-}
-
 - (IBAction)refreshWidgets:(id)sender
 {
     needsRefresh = YES;
