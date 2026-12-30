@@ -863,7 +863,7 @@
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "Uebersicht/Uebersicht-Prefix.pch";
 				INFOPLIST_FILE = "UebersichtTests/UebersichtTests-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = test.uebersicht;
+				PRODUCT_BUNDLE_IDENTIFIER = nl.marliesschijven.MacScreenTests;
 				PRODUCT_NAME = UebersichtTests;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MacScreen.app/Contents/MacOS/MacScreen";
 				WRAPPER_EXTENSION = xctest;
