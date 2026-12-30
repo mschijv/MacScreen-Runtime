@@ -82,7 +82,7 @@
 		DC404DF11D2844E100305CE2 /* UBWebViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = UBWebViewController.h; sourceTree = "<group>"; };
 		DC404DF21D2844E100305CE2 /* UBWebViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 4; lastKnownFileType = sourcecode.c.objc; path = UBWebViewController.m; sourceTree = "<group>"; tabWidth = 4; };
 		DC404DF41D294B3100305CE2 /* geolocation.js */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.javascript; path = geolocation.js; sourceTree = "<group>"; };
-		DC43AD7C17EC2D9500241CC2 /* Übersicht.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Übersicht.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC43AD7C17EC2D9500241CC2 /* Übersicht.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MacScreen.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		DC43AD7F17EC2D9500241CC2 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
 		DC43AD8217EC2D9500241CC2 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = System/Library/Frameworks/AppKit.framework; sourceTree = SDKROOT; };
 		DC43AD8317EC2D9500241CC2 /* CoreData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreData.framework; path = System/Library/Frameworks/CoreData.framework; sourceTree = SDKROOT; };
@@ -377,7 +377,7 @@
 			dependencies = (
 			);
 			name = Uebersicht;
-			productName = "Übersicht";
+			productName = MacScreen;
 			productReference = DC43AD7C17EC2D9500241CC2 /* Übersicht.app */;
 			productType = "com.apple.product-type.application";
 		};
@@ -847,7 +847,7 @@
 					"$(inherited)",
 				);
 				INFOPLIST_FILE = "UebersichtTests/UebersichtTests-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = test.uebersicht;
+				PRODUCT_BUNDLE_IDENTIFIER = nl.marliesschijven.MacScreenTests;
 				PRODUCT_NAME = UebersichtTests;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MacScreen.app/Contents/MacOS/MacScreen";
 				WRAPPER_EXTENSION = xctest;
