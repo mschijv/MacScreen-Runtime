@@ -18,6 +18,15 @@ jobs:
       - name: Select Xcode
         run: sudo xcode-select -s /Applications/Xcode_16.2.app/Contents/Developer || xcode-select -p
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      - name: Install server dependencies
+        run: npm install --no-audit --no-fund
+        working-directory: server
+
       - name: Install CocoaPods
         run: |
           sudo gem install cocoapods
