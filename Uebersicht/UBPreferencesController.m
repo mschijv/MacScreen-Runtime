@@ -112,7 +112,7 @@
     ];
     
     NSURL* defaultDir = [urls[0]
-        URLByAppendingPathComponent:@"Übersicht/widgets"
+        URLByAppendingPathComponent:@"MacScreen/widgets"
         isDirectory:YES
     ];
     
@@ -145,12 +145,6 @@
     
     [fileManager copyItemAtURL:gettinStartedWidget
                          toURL:[defaultWidgetDir URLByAppendingPathComponent:@"GettingStarted.jsx"]
-                         error:&error];
-    
-    NSURL* logo = [[NSBundle mainBundle] URLForResource:@"übersicht-logo" withExtension:@"png"];
-    
-    [fileManager copyItemAtURL:logo
-                         toURL:[defaultWidgetDir URLByAppendingPathComponent:@"logo.png"]
                          error:&error];
     
     if (error) {
