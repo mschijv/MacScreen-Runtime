@@ -8,15 +8,12 @@ on:
 
 jobs:
   build:
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
       - name: Check out source and submodules
         uses: actions/checkout@v4
         with:
           submodules: recursive
-
-      - name: Select Xcode
-        run: sudo xcode-select -s /Applications/Xcode_16.2.app/Contents/Developer || xcode-select -p
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
