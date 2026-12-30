@@ -42,7 +42,7 @@
 	<key>NSHomeKitUsageDescription</key>
 	<string>A widget would like to make use of HomeKit.</string>
 	<key>NSHumanReadableCopyright</key>
-	<string>Copyright © 2019 Felix Hageloh. Released under the GNU General Public License v3.</string>
+	<string>MacScreen. Derived from Übersicht. Released under the GNU General Public License v3 or later; see LICENSE and source notices.</string>
 	<key>NSLocationUsageDescription</key>
 	<string>A widget would like to access your current locatiuon.</string>
 	<key>NSMainNibFile</key>
@@ -57,7 +57,5 @@
 	<true/>
 	<key>OSAScriptingDefinition</key>
 	<string>Uebersicht.sdef</string>
-	<key>SUFeedURL</key>
-	<string>https://raw.githubusercontent.com/felixhageloh/uebersicht/gh-pages/updates.xml.rss</string>
 </dict>
 </plist>
