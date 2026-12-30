@@ -1,71 +1,47 @@
-// This is a simple example Widget to get you started with Übersicht.
-// For the full documentation please visit:
-// https://github.com/felixhageloh/uebersicht
+// MacScreen first-run widget.
+// This widget is intentionally self-contained and contains no external links.
 
-// You can modify this widget as you see fit, or simply delete this file to
-// remove it.
-
-// this is the shell command that gets executed every time this widget refreshes
 export const command = "whoami";
+export const refreshFrequency = false;
 
-// the refresh frequency in milliseconds
-export const refreshFrequency = 1000000;
-
-// the CSS style for this widget, written using Emotion
-// https://emotion.sh/
-export const className =`
+export const className = `
   top: 10%;
   right: 0;
   left: 0;
-  width: 340px;
+  width: 360px;
   box-sizing: border-box;
   margin: auto;
-  padding: 120px 20px 20px;
-  background-color: rgba(255, 255, 255, 0.9);
-  background-image: url('logo.png');
-  background-repeat: no-repeat;
-  background-size: 176px 84px;
-  background-position: 50% 20px;
-  -webkit-backdrop-filter: blur(20px);
-  color: #141f33;
-  font-family: Helvetica Neue;
-  font-weight: 300;
-  border: 2px solid #fff;
-  border-radius: 1px;
-  text-align: justify;
+  padding: 28px;
+  background: rgba(248, 246, 241, 0.96);
+  color: #242424;
+  font-family: -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif;
+  border: 1px solid rgba(0,0,0,0.12);
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.16);
   line-height: 1.5;
 
   h1 {
-    font-size: 20px;
-    margin: 16px 0 8px;
+    font-size: 23px;
+    font-weight: 600;
+    margin: 0 0 12px;
+  }
+
+  p {
+    font-size: 13px;
+    margin: 0 0 10px;
   }
 
   em {
-    font-weight: 400;
     font-style: normal;
+    font-weight: 600;
   }
-`
+`;
 
-// render gets called after the shell command has executed. The command's output
-// is passed in as a string.
-export const render = ({output}) => {
-  return (
-    <div>
-      <h1>Hi, {output}</h1>
-      <p>
-        Thanks for trying out Übersicht!
-        This is an example widget to get you started.
-      </p>
-      <p>
-        To view this example widget, choose <em>'Open Widgets Folder'</em>{' '}
-        from the status bar menu. Use it to create your own widget,
-        or simply delete it.
-      </p>
-      <p>
-        To download other widgets, choose <em>'Visit Widgets Gallery'</em>{' '}
-        from the status bar menu.
-      </p>
-    </div>
-  );
-}
-
+export const render = ({ output }) => (
+  <div>
+    <h1>Welcome to MacScreen</h1>
+    <p>Your desktop widgets are managed locally by MacScreen.</p>
+    <p>Open <em>Open Widgets Folder</em> from the MacScreen menu to add or manage widgets.</p>
+    <p>Use <em>Settings</em> to select your widgets folder and configure interaction and startup behavior.</p>
+  </div>
+);
